@@ -1,0 +1,194 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DimaS\\source\\repos\\lab2_po\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{75672FC2-9A41-4F5D-BECF-CCFB63CE20F8}|lab2_po\\lab2_po.csproj|c:\\users\\dimas\\source\\repos\\lab2_po\\lab2_po\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75672FC2-9A41-4F5D-BECF-CCFB63CE20F8}|lab2_po\\lab2_po.csproj|solutionrelative:lab2_po\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75672FC2-9A41-4F5D-BECF-CCFB63CE20F8}|lab2_po\\lab2_po.csproj|c:\\users\\dimas\\source\\repos\\lab2_po\\lab2_po\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75672FC2-9A41-4F5D-BECF-CCFB63CE20F8}|lab2_po\\lab2_po.csproj|solutionrelative:lab2_po\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75672FC2-9A41-4F5D-BECF-CCFB63CE20F8}|lab2_po\\lab2_po.csproj|c:\\users\\dimas\\source\\repos\\lab2_po\\lab2_po\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75672FC2-9A41-4F5D-BECF-CCFB63CE20F8}|lab2_po\\lab2_po.csproj|solutionrelative:lab2_po\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75672FC2-9A41-4F5D-BECF-CCFB63CE20F8}|lab2_po\\lab2_po.csproj|c:\\users\\dimas\\source\\repos\\lab2_po\\lab2_po\\workorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75672FC2-9A41-4F5D-BECF-CCFB63CE20F8}|lab2_po\\lab2_po.csproj|solutionrelative:lab2_po\\workorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75672FC2-9A41-4F5D-BECF-CCFB63CE20F8}|lab2_po\\lab2_po.csproj|c:\\users\\dimas\\source\\repos\\lab2_po\\lab2_po\\ordersparepart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75672FC2-9A41-4F5D-BECF-CCFB63CE20F8}|lab2_po\\lab2_po.csproj|solutionrelative:lab2_po\\ordersparepart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75672FC2-9A41-4F5D-BECF-CCFB63CE20F8}|lab2_po\\lab2_po.csproj|c:\\users\\dimas\\source\\repos\\lab2_po\\lab2_po\\sparepart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75672FC2-9A41-4F5D-BECF-CCFB63CE20F8}|lab2_po\\lab2_po.csproj|solutionrelative:lab2_po\\sparepart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75672FC2-9A41-4F5D-BECF-CCFB63CE20F8}|lab2_po\\lab2_po.csproj|c:\\users\\dimas\\source\\repos\\lab2_po\\lab2_po\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75672FC2-9A41-4F5D-BECF-CCFB63CE20F8}|lab2_po\\lab2_po.csproj|solutionrelative:lab2_po\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75672FC2-9A41-4F5D-BECF-CCFB63CE20F8}|lab2_po\\lab2_po.csproj|c:\\users\\dimas\\source\\repos\\lab2_po\\lab2_po\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75672FC2-9A41-4F5D-BECF-CCFB63CE20F8}|lab2_po\\lab2_po.csproj|solutionrelative:lab2_po\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75672FC2-9A41-4F5D-BECF-CCFB63CE20F8}|lab2_po\\lab2_po.csproj|c:\\users\\dimas\\source\\repos\\lab2_po\\lab2_po\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75672FC2-9A41-4F5D-BECF-CCFB63CE20F8}|lab2_po\\lab2_po.csproj|solutionrelative:lab2_po\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75672FC2-9A41-4F5D-BECF-CCFB63CE20F8}|lab2_po\\lab2_po.csproj|c:\\users\\dimas\\source\\repos\\lab2_po\\lab2_po\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75672FC2-9A41-4F5D-BECF-CCFB63CE20F8}|lab2_po\\lab2_po.csproj|solutionrelative:lab2_po\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Report.cs",
+              "DocumentMoniker": "C:\\Users\\DimaS\\source\\repos\\lab2_po\\lab2_po\\Report.cs",
+              "RelativeDocumentMoniker": "lab2_po\\Report.cs",
+              "ToolTip": "C:\\Users\\DimaS\\source\\repos\\lab2_po\\lab2_po\\Report.cs",
+              "RelativeToolTip": "lab2_po\\Report.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T20:16:39.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\DimaS\\source\\repos\\lab2_po\\lab2_po\\Employee.cs",
+              "RelativeDocumentMoniker": "lab2_po\\Employee.cs",
+              "ToolTip": "C:\\Users\\DimaS\\source\\repos\\lab2_po\\lab2_po\\Employee.cs",
+              "RelativeToolTip": "lab2_po\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T20:14:33.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WorkOrder.cs",
+              "DocumentMoniker": "C:\\Users\\DimaS\\source\\repos\\lab2_po\\lab2_po\\WorkOrder.cs",
+              "RelativeDocumentMoniker": "lab2_po\\WorkOrder.cs",
+              "ToolTip": "C:\\Users\\DimaS\\source\\repos\\lab2_po\\lab2_po\\WorkOrder.cs",
+              "RelativeToolTip": "lab2_po\\WorkOrder.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA3wCIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T20:13:16.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderSparePart.cs",
+              "DocumentMoniker": "C:\\Users\\DimaS\\source\\repos\\lab2_po\\lab2_po\\OrderSparePart.cs",
+              "RelativeDocumentMoniker": "lab2_po\\OrderSparePart.cs",
+              "ToolTip": "C:\\Users\\DimaS\\source\\repos\\lab2_po\\lab2_po\\OrderSparePart.cs",
+              "RelativeToolTip": "lab2_po\\OrderSparePart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T20:12:20.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SparePart.cs",
+              "DocumentMoniker": "C:\\Users\\DimaS\\source\\repos\\lab2_po\\lab2_po\\SparePart.cs",
+              "RelativeDocumentMoniker": "lab2_po\\SparePart.cs",
+              "ToolTip": "C:\\Users\\DimaS\\source\\repos\\lab2_po\\lab2_po\\SparePart.cs",
+              "RelativeToolTip": "lab2_po\\SparePart.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T20:11:24.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "C:\\Users\\DimaS\\source\\repos\\lab2_po\\lab2_po\\OrderService.cs",
+              "RelativeDocumentMoniker": "lab2_po\\OrderService.cs",
+              "ToolTip": "C:\\Users\\DimaS\\source\\repos\\lab2_po\\lab2_po\\OrderService.cs",
+              "RelativeToolTip": "lab2_po\\OrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T20:10:16.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Service.cs",
+              "DocumentMoniker": "C:\\Users\\DimaS\\source\\repos\\lab2_po\\lab2_po\\Service.cs",
+              "RelativeDocumentMoniker": "lab2_po\\Service.cs",
+              "ToolTip": "C:\\Users\\DimaS\\source\\repos\\lab2_po\\lab2_po\\Service.cs",
+              "RelativeToolTip": "lab2_po\\Service.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T20:07:50.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Users\\DimaS\\source\\repos\\lab2_po\\lab2_po\\Car.cs",
+              "RelativeDocumentMoniker": "lab2_po\\Car.cs",
+              "ToolTip": "C:\\Users\\DimaS\\source\\repos\\lab2_po\\lab2_po\\Car.cs",
+              "RelativeToolTip": "lab2_po\\Car.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T20:06:07.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\DimaS\\source\\repos\\lab2_po\\lab2_po\\Customer.cs",
+              "RelativeDocumentMoniker": "lab2_po\\Customer.cs",
+              "ToolTip": "C:\\Users\\DimaS\\source\\repos\\lab2_po\\lab2_po\\Customer.cs",
+              "RelativeToolTip": "lab2_po\\Customer.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA1wBAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T20:02:13.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DimaS\\source\\repos\\lab2_po\\lab2_po\\Program.cs",
+              "RelativeDocumentMoniker": "lab2_po\\Program.cs",
+              "ToolTip": "C:\\Users\\DimaS\\source\\repos\\lab2_po\\lab2_po\\Program.cs",
+              "RelativeToolTip": "lab2_po\\Program.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAkwCkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T15:46:48.24Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

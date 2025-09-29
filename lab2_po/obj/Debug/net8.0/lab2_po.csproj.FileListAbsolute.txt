@@ -1,0 +1,14 @@
+C:\Users\DimaS\source\repos\lab2_po\lab2_po\bin\Debug\net8.0\lab2_po.exe
+C:\Users\DimaS\source\repos\lab2_po\lab2_po\bin\Debug\net8.0\lab2_po.deps.json
+C:\Users\DimaS\source\repos\lab2_po\lab2_po\bin\Debug\net8.0\lab2_po.runtimeconfig.json
+C:\Users\DimaS\source\repos\lab2_po\lab2_po\bin\Debug\net8.0\lab2_po.dll
+C:\Users\DimaS\source\repos\lab2_po\lab2_po\bin\Debug\net8.0\lab2_po.pdb
+C:\Users\DimaS\source\repos\lab2_po\lab2_po\obj\Debug\net8.0\lab2_po.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DimaS\source\repos\lab2_po\lab2_po\obj\Debug\net8.0\lab2_po.AssemblyInfoInputs.cache
+C:\Users\DimaS\source\repos\lab2_po\lab2_po\obj\Debug\net8.0\lab2_po.AssemblyInfo.cs
+C:\Users\DimaS\source\repos\lab2_po\lab2_po\obj\Debug\net8.0\lab2_po.csproj.CoreCompileInputs.cache
+C:\Users\DimaS\source\repos\lab2_po\lab2_po\obj\Debug\net8.0\lab2_po.dll
+C:\Users\DimaS\source\repos\lab2_po\lab2_po\obj\Debug\net8.0\refint\lab2_po.dll
+C:\Users\DimaS\source\repos\lab2_po\lab2_po\obj\Debug\net8.0\lab2_po.pdb
+C:\Users\DimaS\source\repos\lab2_po\lab2_po\obj\Debug\net8.0\lab2_po.genruntimeconfig.cache
+C:\Users\DimaS\source\repos\lab2_po\lab2_po\obj\Debug\net8.0\ref\lab2_po.dll
